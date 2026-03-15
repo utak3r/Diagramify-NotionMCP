@@ -1,5 +1,7 @@
 # Diagramify - Notion MCP client
 
+![Tech Stack](https://img.shields.io/badge/Tech%20Stack-Python%20%7C%20MCP%20%7C%20Notion%20API%20%7C%20Gemini%20AI-blue)
+
 Diagramify is a simple tool for Notion.
 I'm often writing system descriptions etc. - this MCP client takes pages assigned to it
 and creates a diagram describing what's in the text.
