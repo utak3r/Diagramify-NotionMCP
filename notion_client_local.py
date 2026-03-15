@@ -12,7 +12,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 SERVER_URL = os.getenv("SERVER_URL", "http://localhost:8000/sse")
 SIGNATURE_PREFIX = "--- Diagramify Sync: "
 FORCE_UPDATE = False
-FORCE_HARDCODED_DIAGRAM = True
+FORCE_HARDCODED_DIAGRAM = False
 HARDCODED_DIAGRAM = "graph TD\n  A[Start] --> B{Is it working?}\n  B -- Yes --> C[Super]\n  B -- Nope --> D[Debug]"
 
 client_gemini = genai.Client(api_key=GEMINI_API_KEY)
