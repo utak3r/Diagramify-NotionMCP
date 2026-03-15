@@ -1,0 +1,7 @@
+mcp
+httpx
+PyYAML
+uvicorn
+starlette
+google-genai
+python-dotenv
